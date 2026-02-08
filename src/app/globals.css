@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+  --warmYellow: #FFF8E7;
+  --softBlue: #E8F4FD;
+  --mintGreen: #E8F5E9;
+  --lavender: #F3E5F5;
+  --peach: #FFF3E0;
+}
+
+body {
+  font-family: 'Nunito', system-ui, sans-serif;
+  background-color: var(--warmYellow);
+  color: #333;
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .card-shadow {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  }
+}
